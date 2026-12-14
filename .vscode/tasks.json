@@ -1,0 +1,23 @@
+{
+  // Cmd+Shift+B  → checks the lesson you have open (or shows overall progress)
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Check this lesson",
+      "type": "shell",
+      "command": "python3",
+      "args": ["${workspaceFolder}/check.py", "${file}"],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true, "focus": false },
+      "problemMatcher": []
+    },
+    {
+      "label": "Show my progress (all lessons)",
+      "type": "shell",
+      "command": "python3",
+      "args": ["${workspaceFolder}/check.py"],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    }
+  ]
+}

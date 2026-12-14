@@ -1,0 +1,10 @@
+{
+  "workbench.startupEditor": "readme",
+  "files.exclude": { "**/__pycache__": true, ".backup": true },
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true,
+  "editor.renderWhitespace": "boundary",
+  "editor.rulers": [100],
+  "python.terminal.executeInFileDir": false,
+  "terminal.integrated.cwd": "${workspaceFolder}"
+}
