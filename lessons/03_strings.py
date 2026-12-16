@@ -89,27 +89,27 @@ first_char = text[0]
 last_char = text[-1]
 
 # 3. The first word, "Cracking", using a slice.
-first_word = ...
+first_word = text[0:8]
 
 # 4. text  reversed.
-reversed_text = ...
+reversed_text = text[::-1]
 
 # 5. text  in all lowercase.
-lowercase = ...
+lowercase = text.lower()
 
 # 6. How many times the letter "i" (lowercase) appears in  text.
-count_i = ...
+count_i = text.count("i")
 
 # 7. A list of the words in  text  (use .split()).
-words = ...
+words = text.split()
 
 # 8. text  with every space replaced by "%20"  (this is CtCI problem 1.3!).
-urlified = ...
+urlified = text.replace(" ", "%20")
 
 # 9. Is the word "Coding" inside  text?  (a bool)
-has_coding = ...
+has_coding = "Coding" in text
 
 # 10. The position of "c" in the alphabet, counting from 0 ("a" = 0, "b" = 1),
 #     using ord().
 letter = "c"
-letter_position = ...
+letter_position = ord(letter) - ord("a")
