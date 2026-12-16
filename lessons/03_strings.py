@@ -83,10 +83,10 @@ print(ord("c") - ord("a"))              # 2  → "c" is letter #2 (counting from
 text = "Cracking the Coding Interview"
 
 # 1. The first character of  text.
-first_char = ...
+first_char = text[0]
 
 # 2. The last character of  text  (use a negative index).
-last_char = ...
+last_char = text[-1]
 
 # 3. The first word, "Cracking", using a slice.
 first_word = ...
