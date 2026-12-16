@@ -92,45 +92,45 @@ def double(n):
 
 def add(a, b):
     """Return the sum of a and b.   add(2, 3) -> 5"""
-    pass
+    return a + b
 
 
 def cube(n):
     """Return n to the power of 3.   cube(2) -> 8"""
-    pass
+    return n ** 3
 
 
 def last_digit(n):
     """Return the last digit of a non-negative integer.   last_digit(1234) -> 4"""
-    pass
+    return n % 10
 
 
 def full_name(first, last):
     """Return first and last joined by a space.   full_name("Ada", "Lovelace") -> "Ada Lovelace" """
-    pass
+    return first + " " + last
 
 
 def shout(text):
     """Return text in UPPERCASE with "!" at the end.   shout("hi") -> "HI!" """
-    pass
+    return text.upper() + "!"
 
 
 def is_even(n):
     """Return True if n is even, False otherwise. (Hint: one line, no 'if' needed.)"""
-    pass
+    return n % 2 == 0
 
 
 def celsius_to_fahrenheit(c):
     """F = C * 9 / 5 + 32.   celsius_to_fahrenheit(100) -> 212.0"""
-    pass
+    return c * 9 / 5 + 32
 
 
 def reverse(s):
     """Return the string reversed.   reverse("abc") -> "cba" """
-    pass
+    return s[::-1]
 
 
 def power(base, exponent=2):
     """Return base ** exponent. If exponent isn't given, square it.
     power(3) -> 9      power(2, 5) -> 32"""
-    pass
+    return base ** exponent
